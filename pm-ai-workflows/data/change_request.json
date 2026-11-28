@@ -1,0 +1,15 @@
+{
+  "id": "CR-017",
+  "title": "Add in-app loyalty rewards",
+  "type": "Scope addition",
+  "requested_by": "VP Marketing",
+  "date": "2026-01-20",
+  "description": "Marketing wants a points-based loyalty programme visible in the app at launch.",
+  "added_work_packages": 10,
+  "estimated_cost": 45000,
+  "estimated_effort_days": 30,
+  "estimated_delay_days": 15,
+  "touches_critical_path": true,
+  "new_dependencies": ["Loyalty vendor API"],
+  "business_value": "High"
+}

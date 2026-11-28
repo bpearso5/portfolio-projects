@@ -1,0 +1,13 @@
+id,task,owner,manager,slack,due,status,blocked_since,completed
+A1,Finish checkout integration,Marcus,Dana,@marcus,2026-01-24,in_progress,,
+A2,Update QA test plan,Priya,Dana,@priya,2026-01-23,in_progress,,
+A3,Draft launch announcement,Lena,Dana,@lena,2026-01-27,todo,,
+A4,Confirm store listing assets,Lena,Dana,@lena,2026-01-16,in_progress,,
+A5,Set up monitoring dashboard,Marcus,Dana,@marcus,2026-01-20,in_progress,,
+A6,Vendor contract signature,Priya,Dana,@priya,2026-01-18,blocked,2026-01-15,
+A7,Security review sign-off,Sam,Dana,@sam,2026-01-22,todo,,
+A8,Release notes,Lena,Dana,@lena,2026-01-14,done,,2026-01-13
+A9,Crash analytics setup,Marcus,Dana,@marcus,2026-01-12,done,,2026-01-14
+A10,Beta tester list,Priya,Dana,@priya,2026-01-10,done,,2026-01-09
+A11,Pricing page copy,Sam,Dana,@sam,2026-01-17,done,,2026-01-17
+A12,Support macros,Lena,Dana,@lena,2026-01-15,in_progress,,

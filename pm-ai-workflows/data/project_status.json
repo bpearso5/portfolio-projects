@@ -1,0 +1,43 @@
+{
+  "project": "Atlas Mobile App Launch",
+  "period": "2026-01-13 to 2026-01-20",
+  "as_of": "2026-01-20",
+  "budget": {"planned": 250000, "spent": 185000, "forecast_at_completion": 262000},
+  "schedule": {"planned_pct": 80, "actual_pct": 76},
+  "tasks": {"total": 186, "completed": 142, "in_progress": 26, "blocked": 11, "not_started": 7},
+  "on_time_delivery_pct": 92,
+  "milestones": [
+    {"name": "Design sign-off", "date": "2025-12-12", "status": "done"},
+    {"name": "Payments sandbox live", "date": "2026-01-10", "status": "done"},
+    {"name": "Beta release (10% rollout)", "date": "2026-01-31", "status": "at_risk"},
+    {"name": "Public launch", "date": "2026-03-02", "status": "planned"}
+  ],
+  "accomplishments": [
+    "Payment vendor sandbox access confirmed",
+    "Phased rollout (10% first) agreed with stakeholders",
+    "Crash-free rate in internal testing reached 99.7%"
+  ],
+  "risks": [
+    {"title": "Two engineers on leave next sprint", "severity": "High", "mitigation": "Reallocating checkout work; contractor under review"},
+    {"title": "Cloud spend forecast 8% over plan", "severity": "Medium", "mitigation": "Load-test environments to be scaled down after beta"}
+  ],
+  "decisions_needed": [
+    "Approve a contractor (est. $12k) to protect the 31 Jan beta date"
+  ],
+  "next_steps": [
+    "Complete checkout integration (due 24 Jan)",
+    "Stand up monitoring dashboard before the 31 Jan go/no-go",
+    "Finalise app store listing assets"
+  ],
+  "team_focus": [
+    {"owner": "Marcus", "items": ["Checkout integration - due 24 Jan", "Monitoring dashboard - due 31 Jan"]},
+    {"owner": "Priya", "items": ["QA plan for phased rollout - due 23 Jan", "Vendor contract review"]},
+    {"owner": "Lena", "items": ["Launch announcement - due 27 Jan", "Store listing assets - overdue"]}
+  ],
+  "blockers": ["Store listing assets are 2 days overdue", "Vendor contract signature pending"],
+  "stakeholders": [
+    {"name": "Elena Ruiz", "audience": "executive", "email": "elena@example.com"},
+    {"name": "Tom Okafor", "audience": "client", "email": "tom@client.example.com"},
+    {"name": "Atlas Team", "audience": "team", "email": "atlas-team@example.com"}
+  ]
+}

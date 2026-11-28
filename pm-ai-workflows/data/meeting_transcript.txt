@@ -1,0 +1,14 @@
+Meeting: Atlas Launch Sync
+Date: 2026-01-20
+Attendees: Dana (PM), Priya, Marcus, Lena
+
+[00:02] Dana: Thanks all. Goal today is to lock the launch plan for the mobile app.
+[05:14] Marcus: The payment API vendor confirmed sandbox access. I'll finish the checkout integration by Jan 24.
+[12:37] Dana: We decided to go with the phased rollout, 10% of users first.
+[18:26] Dana: Priya, can you update the QA test plan for the phased rollout by Friday?
+[27:09] Lena: I will draft the launch announcement and share it with marketing by January 27.
+[31:20] Priya: We agreed that crash-free rate must be above 99.5% before we expand the rollout.
+[35:47] Dana: Marcus, please set up the monitoring dashboard before the Jan 31 go/no-go. This is urgent.
+[40:10] Lena: Let me confirm the app store listing assets by next Tuesday.
+[42:18] Dana: Great. I'll send the revised timeline to the exec team by Feb 3.
+[43:02] Priya: I can review the vendor contract too.
