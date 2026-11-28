@@ -1,0 +1,32 @@
+[
+  {
+    "channel": "@dana",
+    "text": "Dana: *Confirm store listing assets* (Lena) is 4 days overdue and still open - needs your help to unblock or re-prioritise.",
+    "kind": "escalate",
+    "task_id": "A4"
+  },
+  {
+    "channel": "@dana",
+    "text": "Dana: *Vendor contract signature* (Priya) is blocked for 5 days and still open - needs your help to unblock or re-prioritise.",
+    "kind": "escalate",
+    "task_id": "A6"
+  },
+  {
+    "channel": "@dana",
+    "text": "Dana: *Support macros* (Lena) is 5 days overdue and still open - needs your help to unblock or re-prioritise.",
+    "kind": "escalate",
+    "task_id": "A12"
+  },
+  {
+    "channel": "@marcus",
+    "text": "Hi Marcus, *Set up monitoring dashboard* is due today. Can you confirm it will land, or tell me what's in the way?",
+    "kind": "due_today",
+    "task_id": "A5"
+  },
+  {
+    "channel": "@sam",
+    "text": "Hi Sam 👋 quick heads-up: *Security review sign-off* is due in 2 day(s) (2026-01-22). Anything blocking you?",
+    "kind": "reminder",
+    "task_id": "A7"
+  }
+]

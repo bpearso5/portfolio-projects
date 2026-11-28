@@ -62,7 +62,9 @@ def categorise(doc):
 
 
 def tag(doc, n=5):
-    freq = Counter(t for t in tokens(doc["title"] + " " + doc["body"]) if len(t) > 3 and not t.isdigit())
+    """Most frequent meaningful words (unstemmed, so tags stay readable)."""
+    words = re.findall(r"[a-z][a-z\-']+", (doc["title"] + " " + doc["body"]).lower())
+    freq = Counter(w for w in words if len(w) > 3 and w not in STOP)
     return [w for w, _ in freq.most_common(n)]
 
 

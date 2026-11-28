@@ -1,0 +1,74 @@
+{
+  "name": "Atlas Launch Sync",
+  "lists": [
+    "To Do",
+    "In Progress",
+    "Review",
+    "Done"
+  ],
+  "cards": [
+    {
+      "id": "T-001",
+      "name": "Update the QA test plan for the phased rollout",
+      "list": "To Do",
+      "owner": "Priya",
+      "due": "2026-01-23",
+      "priority": "High",
+      "desc": "Source: [18:26] Dana: Priya, can you update the QA test plan for the phased rollout by Friday?"
+    },
+    {
+      "id": "T-002",
+      "name": "Finish the checkout integration",
+      "list": "To Do",
+      "owner": "Marcus",
+      "due": "2026-01-24",
+      "priority": "Medium",
+      "desc": "Source: [05:14] Marcus: I'll finish the checkout integration by Jan 24."
+    },
+    {
+      "id": "T-003",
+      "name": "Draft the launch announcement and share it with marketing",
+      "list": "To Do",
+      "owner": "Lena",
+      "due": "2026-01-27",
+      "priority": "Medium",
+      "desc": "Source: [27:09] Lena: I will draft the launch announcement and share it with marketing by January 27."
+    },
+    {
+      "id": "T-004",
+      "name": "Confirm the app store listing assets",
+      "list": "To Do",
+      "owner": "Lena",
+      "due": "2026-01-27",
+      "priority": "Medium",
+      "desc": "Source: [40:10] Lena: Let me confirm the app store listing assets by next Tuesday."
+    },
+    {
+      "id": "T-005",
+      "name": "Set up the monitoring dashboard before the go/no-go",
+      "list": "To Do",
+      "owner": "Marcus",
+      "due": "2026-01-31",
+      "priority": "High",
+      "desc": "Source: [35:47] Dana: Marcus, please set up the monitoring dashboard before the Jan 31 go/no-go."
+    },
+    {
+      "id": "T-006",
+      "name": "Send the revised timeline to the exec team",
+      "list": "To Do",
+      "owner": "Dana",
+      "due": "2026-02-03",
+      "priority": "Medium",
+      "desc": "Source: [42:18] Dana: I'll send the revised timeline to the exec team by Feb 3."
+    },
+    {
+      "id": "T-007",
+      "name": "Review the vendor contract",
+      "list": "To Do",
+      "owner": "Priya",
+      "due": null,
+      "priority": "Medium",
+      "desc": "Source: [43:02] Priya: I can review the vendor contract too.\n⚠ No deadline stated - confirm one."
+    }
+  ]
+}
