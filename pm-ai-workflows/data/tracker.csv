@@ -1,0 +1,28 @@
+id,project,task,owner,due,status,blocked_by
+W1,Website Redesign,Finalize sitemap,Ava,2026-01-08,done,
+W2,Website Redesign,Design homepage,Ben,2026-01-12,done,
+W3,Website Redesign,Build CMS templates,Ava,2026-01-22,in_progress,
+W4,Website Redesign,Content migration,Cho,2026-02-05,todo,
+W5,Website Redesign,Launch QA,Ben,2026-02-14,todo,
+M1,Mobile App Launch,Checkout integration,Marcus,2026-01-24,in_progress,
+M2,Mobile App Launch,Payment API sandbox,Marcus,2026-01-10,done,
+M3,Mobile App Launch,QA test plan,Priya,2026-01-23,in_progress,
+M4,Mobile App Launch,Store listing assets,Lena,2026-01-18,in_progress,
+M5,Mobile App Launch,Monitoring dashboard,Marcus,2026-01-31,todo,M1
+M6,Mobile App Launch,Beta rollout,Priya,2026-02-03,todo,M1
+C1,CRM Integration,API mapping,Sam,2026-01-09,done,
+C2,CRM Integration,Auth connector,Sam,2026-01-14,in_progress,
+C3,CRM Integration,Sync engine,Sam,2026-01-16,blocked,C2
+C4,CRM Integration,Field mapping UI,Ines,2026-01-17,in_progress,
+C5,CRM Integration,UAT,Ines,2026-01-30,todo,C3
+C6,CRM Integration,Go-live,Sam,2026-02-10,todo,C5
+K1,Marketing Campaign,Campaign brief,Lena,2026-01-05,done,
+K2,Marketing Campaign,Creative assets,Lena,2026-01-15,done,
+K3,Marketing Campaign,Landing page,Ava,2026-01-25,in_progress,
+K4,Marketing Campaign,Email sequence,Cho,2026-02-01,todo,
+K5,Marketing Campaign,Launch,Lena,2026-02-20,todo,
+D1,Data Migration,Schema audit,Raj,2026-01-11,done,
+D2,Data Migration,Mapping spec,Raj,2026-01-19,in_progress,
+D3,Data Migration,Dry run,Raj,2026-01-26,todo,D2
+D4,Data Migration,Cutover plan,Ines,2026-02-05,todo,
+D5,Data Migration,Cutover,Raj,2026-02-18,todo,D3

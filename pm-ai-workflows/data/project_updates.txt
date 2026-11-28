@@ -1,0 +1,10 @@
+# date | source | update text
+2026-01-06 | Weekly status | The design team is stretched thin; two engineers are on leave next sprint and bandwidth is tight.
+2026-01-08 | Vendor call | The payments vendor is still waiting on our compliance documents, so sandbox access may slip.
+2026-01-12 | Weekly status | Marketing asked for a new loyalty feature; this is a new requirement that was not in the original scope.
+2026-01-13 | Standup | Checkout integration failed regression tests again; API error rate is high in staging.
+2026-01-15 | Finance | Cloud spend forecast is over budget by 8% after the load tests.
+2026-01-16 | Weekly status | Vendor sandbox access confirmed and credentials issued.
+2026-01-19 | Weekly status | Two engineers on leave leaves capacity short on the critical path; the team is overallocated again.
+2026-01-19 | Weekly status | Another change request from the exec team; scope expanding again.
+2026-01-20 | Standup | Store listing assets delayed; we are behind schedule for the go/no-go.
