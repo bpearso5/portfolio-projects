@@ -11,7 +11,7 @@ python -m pm_workflows ask "Why did we choose PayCo?"
 python -m pytest -q                              # 12 tests
 ```
 Zero dependencies (stdlib only). Set `ANTHROPIC_API_KEY` (and `pip install anthropic`) to route the *writing*
-steps through Claude; everything else is deterministic code. Results land in `output/` (generated on each run, not committed).
+steps through Claude; everything else is deterministic code. Results land in `output/`. A curated copy of the sample results is committed so you can read them without running anything; regenerate with `python -m pm_workflows all` after changing code or data.
 
 ---
 
@@ -43,7 +43,7 @@ pm_workflows/
   w1_meeting.py … w7_knowledge.py
   __main__.py          CLI
 data/                  sample inputs (transcript, tracker, change request, docs …)
-output/                generated results of each workflow (created when you run the CLI)
+output/                sample results of each workflow (regenerated on every run)
 ```
 
 ---
